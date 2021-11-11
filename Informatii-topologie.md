@@ -1,11 +1,11 @@
 1. 	Informații topologie
 Topologia rețelelor este studiul de aranjament sau cartografierea elementelor (legături, noduri etc.) dintr-o rețea, în special interconexiunile fizice (reale) și logice (virtuale) dintre noduri.O rețea locală este un exemplu de rețea care prezintă atât o topologie fizică cât și o topologie logică. În general, tehnologia rețelelor locale este bazată pe teoria grafurilor.
  *•     Tipurile de topologii
-    o	    topologii fizice- tratează aspectul spațial și organizarea fizică a stațiilor din rețea și a cablurilor
-    o	    topologii logice- se referă la modul în care se realizează comunicarea în rețea, la modul în care datele circulă între stații
+    	 *    -> topologii fizice- tratează aspectul spațial și organizarea fizică a stațiilor din rețea și a cablurilor
+    	 *    ->topologii logice- se referă la modul în care se realizează comunicarea în rețea, la modul în care datele circulă între stații
  
 *  Se disting următoarele categorii de rețele: 
-  *   o	    rețele de tip magistrală (bus) – conectarea tuturor sistemelor de calcul și a tuturor echipamentelor se face liniar prin intermediul unui cablu numit trunchi. Toate datele sunt transmise in toată rețeaua, dar sunt recepționate doar de calculatorul sau dispozitivul căruia îi sunt destinate. La capetele trunchiului de rețea se montează câte un dispozitiv numit terminator, cu scopul de a capta semnalele libere, respectiv semnalele care nu au fost recepționate de niciun nod din rețea;
+  *   ->	    rețele de tip magistrală (bus) – conectarea tuturor sistemelor de calcul și a tuturor echipamentelor se face liniar prin intermediul unui cablu numit trunchi. Toate datele sunt transmise in toată rețeaua, dar sunt recepționate doar de calculatorul sau dispozitivul căruia îi sunt destinate. La capetele trunchiului de rețea se montează câte un dispozitiv numit terminator, cu scopul de a capta semnalele libere, respectiv semnalele care nu au fost recepționate de niciun nod din rețea;
    *  o	    topologia de tip inel – într-o topologie de tip inel, fiecare calculator este conectat la următorul, iar ultimul este conectat la primul;
   *   o	    topologia de tip stea-conectarea tuturor sistemelor de calcul, precum și a echipamentelor periferice se face prin intermediul unui dispozitiv special numit concentrator sau hub. Astfel fiecare nod din rețea are legătură directă cu hub-ul, realizându-se astfel o legătură permanentă între nodurile rețelei. Rețeaua funcționează atât timp cât nodul central este in funcțiune, fiecare nod al rețelei fiind independent de celelalte noduri;
    *  o	    topologia de tip stea extinsă-Este prezentă multiplicarea nodurilor centrale, permițând lucrul rețelei chiar dacă unul din nodurile centrale se defectează. Are o performanță mai mare ca Star.
