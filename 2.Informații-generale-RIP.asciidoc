@@ -1,0 +1,8 @@
+În informatică și telecomunicație, un protocol de comunicații este un set de reguli și norme care permite ca două sau mai multe entități dintr-un sistem de comunicații să comunice între ele prin transmiterea de informație printr-un mediu de orice tip prin variația unei mărimi fizice.
+Protocoalele controlează toate aspectele comunicațiilor de date, incluzând:
+o	Cum e construită fizic rețeaua?
+o	Cum sunt conectate între ele calculatoarele din rețea? 
+o	Cum sunt formatate datele pentru transmitere? 
+o	Cum sunt trimise datele? 
+o	Ce se întâmplă când apar erori și cum se pot corecta erorile?
+
